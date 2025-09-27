@@ -1,0 +1,62 @@
+/* App.css */
+
+.app-container {
+  background: rgba(255, 255, 255, 0.9);
+  margin-top: 50px;
+  padding: 30px;
+  width: 600px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.app-container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0d1b2a;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+h3 {
+  margin: 20px 0 10px;
+  color: #333;
+  font-size: 20px;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card {
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Different colors for Students and Teachers */
+.student-card {
+  background: #e3f2fd; /* Light blue */
+  border-left: 6px solid #2196f3;
+}
+
+.teacher-card {
+  background: #fce4ec; /* Light pink */
+  border-left: 6px solid #e91e63;
+}
